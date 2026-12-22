@@ -1,9 +1,9 @@
 # gis-data-tools
 
 A collection of Python utilities for processing GPS and GIS data, with workflows
-for comparing GPX track and waypoint data, converting GPS tracks and waypoints
-into KML, and extracting polygon coordinates from Google My Maps exports (KML)
-into CSV.
+for comparing GPX track and waypoint data, converting GPS track and waypoint
+files into a KML file, and extracting polygon coordinates from Google My Maps
+exports (KML) into CSV.
 
 ## Utilities
 
