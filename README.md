@@ -1,30 +1,35 @@
 # gis-data-tools
 
 A collection of Python utilities for processing GPS and GIS data, with workflows
-for validating GPX files, converting GPS tracks and waypoints into KML, and
-extracting polygon coordinates from Google My Maps exports (KML) into CSV.
+for comparing GPX track and waypoint data, converting GPS tracks and waypoints
+into KML, and extracting polygon coordinates from Google My Maps exports (KML)
+into CSV.
 
 ## Utilities
 
-### 1. GPX Trackpoint and Waypoint Validation
+### 1. GPX Trackpoint and Waypoint Distance Check
 
-`match_trkpt_wpt.py` compares trackpoints and waypoints from GPX files to
-check whether waypoints are located sufficiently close (< 5 meters) to the
-recorded GPS track. This helps identify waypoints that may be inaccurately
-positioned or located too far from the actual route. Update option is provided
-when waypoint(s) are offroute.
+`match_trkpt_wpt.py` compares waypoints against trackpoints to identify
+waypoints that are located too far from the recorded track (> 5 meters).
+This helps identify waypoints that may be inaccurately positioned. Update option
+is provided when waypoint(s) are offroute.
 
 ### 2. GPX to KML Conversion
 
 `gpx2mymapkml.py` combines trackpoints and waypoints GPX files into a KML
 file for visualization on Google My Maps. This allows GPS tracks and waypoint
-locations to be viewed together on Google My Maps.
+locations to be viewed together on Google My Maps. The script also uses the
+lab's plant controlled vocabulary spreadsheet to translate field survey
+numbering codes into human-readable plant IDs. This links GPS locations
+with standardized plant identifiers, making field observations easier to
+navigate and visualize.
 
 ### 3. Google My Maps KML to CSV Conversion
 
-`mymapkml2csv.py` extracts polygon geometry data from a KML file from
-Google My Maps, and converts the data into CSV format to include on the lab's
-datasheet.
+`mymapkml2csv.py` extracts polygon geometry data from a KML file exported from
+Google My Maps, and converts the data into CSV format for integration into the
+lab's datasheet. The resulting CSV includes survey site names, GPS coordinates,
+and plant species recorded at each site.
 
 ## Requirements
 
