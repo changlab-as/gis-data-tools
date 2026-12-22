@@ -6,7 +6,7 @@ extracting polygon coordinates from Google My Maps exports (KML) into CSV.
 
 ## Utilities
 
-- GPX Trackpoint and Waypoint Validation
+### 1. GPX Trackpoint and Waypoint Validation
 
     `match_trkpt_wpt.py` compares trackpoints and waypoints from GPX files to
     check whether waypoints are located sufficiently close (< 5 meters) to the
@@ -14,13 +14,13 @@ extracting polygon coordinates from Google My Maps exports (KML) into CSV.
     positioned or located too far from the actual route. Update option is provided
     when waypoint(s) are offroute.
 
-- GPX to KML Conversion
+### 2. GPX to KML Conversion
 
     `gpx2mymapkml.py` combines trackpoints and waypoints GPX files into a KML
     file for visualization on Google My Maps. This allows GPS tracks and waypoint
     locations to be viewed together on Google My Maps.
 
-- Google My Maps KML to CSV Conversion
+### 3. Google My Maps KML to CSV Conversion
 
     `mymapkml2csv.py` extracts polygon geometry data from a KML file from
     Google My Maps, and converts the data into CSV format to include on the lab's
