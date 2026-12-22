@@ -69,19 +69,19 @@ poetry run python <script-path>
 
 Run each utility from the project root directory.
 
-Validate GPX trackpoints and waypoints
+### Validate GPX trackpoints and waypoints
 
 ```
 poetry run python src/gis_data_tools/match_trkpt_wpt.py
 ```
 
-Convert GPX files to KML
+### Convert GPX files to KML
 
 ```
 poetry run python src/gis_data_tools/gpx2mymapkml.py
 ```
 
-Extract polygon data from KML to CSV
+### Extract polygon data from KML to CSV
 
 ```
 poetry run python src/gis_data_tools/mymapkml2csv.py
@@ -89,7 +89,7 @@ poetry run python src/gis_data_tools/mymapkml2csv.py
 
 ## Running Tests
 
-Run the test suite using pytest:
+### Run the test suite using pytest:
 
 ```
 poetry run pytest
