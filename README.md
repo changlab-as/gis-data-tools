@@ -72,19 +72,19 @@ Run each utility from the project root directory.
 Validate GPX trackpoints and waypoints
 
 ```
-python src/gis_data_tools/match_trkpt_wpt.py
+poetry run python src/gis_data_tools/match_trkpt_wpt.py
 ```
 
 Convert GPX files to KML
 
 ```
-python src/gis_data_tools/gpx2mymapkml.py
+poetry run python src/gis_data_tools/gpx2mymapkml.py
 ```
 
 Extract polygon data from KML to CSV
 
 ```
-python src/gis_data_tools/mymapkml2csv.py
+poetry run python src/gis_data_tools/mymapkml2csv.py
 ```
 
 ## Running Tests
